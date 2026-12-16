@@ -1,6 +1,6 @@
 # checkout — Atelier No. 8 fictional wardrobe
 
-**Planned demo URL:** `https://astafofo.github.io/checkout/` (planned; not published)
+**Live demo:** https://astafofo.github.io/checkout/
 
 A fictional luxury-fashion storefront presented as an editorial collection, not a real shop.
 
